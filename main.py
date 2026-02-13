@@ -30,7 +30,7 @@ app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 #to create database
 
 engine = create_engine(DATABASE_URL)
-Base.metadata.create_all(engine)
+# Base.metadata.create_all(engine)
 
 
 @app.get("/")
